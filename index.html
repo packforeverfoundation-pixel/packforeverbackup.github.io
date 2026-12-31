@@ -4,62 +4,52 @@
 <meta charset="UTF-8">
 <title>Pack Forever Foundation</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Supporting CSU Pueblo student-athlete alumni through community, connection, and resources when it matters most.">
+<meta property="og:title" content="Pack Forever Foundation">
+<meta property="og:description" content="Supporting CSU Pueblo student-athlete alumni through community, connection, and resources when it matters most.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://packforever.org/">
+<meta property="og:image" content="https://packforever.org/images/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="stylesheet" href="styles.css">
-<style>
-
-
-/* Subtle divider between stacked board-cta sections */
-.board-cta + .board-cta {
-  border-top: 1px solid rgba(255,255,255,0.08);
-}
-
-/* Side-by-side CTAs */
-.cta-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-
-.cta-row .board-cta {
-  margin: 0;
-}
-
-.cta-row .board-cta + .board-cta {
-  border-left: 1px solid rgba(255,255,255,0.08);
-  border-top: none;
-}
-
-@media (max-width: 768px) {
-  .cta-row {
-    grid-template-columns: 1fr;
-  }
-  .cta-row .board-cta + .board-cta {
-    border-left: none;
-    border-top: 1px solid rgba(255,255,255,0.08);
-  }
-}
-</style>
 </head>
 <body>
 
+<!-- NAV -->
+<header class="site-header">
+  <a class="brand" href="index.html"><img src="images/logo-mark.png" alt="" width="44" height="44"><span>Pack Forever</span></a>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="events.html">Events</a>
+    <a href="impact.html">Make an Impact</a>
+    <a href="board.html">Board</a>
+  </nav>
+  <a class="btn red nav-donate" href="https://buy.stripe.com/3cIdR294R9kI8CU5gocEw04" target="_blank" rel="noopener">Donate</a>
+</header>
+
 <!-- HERO -->
-<div class="hero">
-  <h1 class="fade-in">Pack Forever Foundation</h1>
-  <p class="fade-in delay-1">
-    Supporting CSU Pueblo student-athlete alumni through community, connection,
-    and resources when it matters most.
-  </p>
+<div class="hero hero-home">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <h1>Once a teammate, always part of the Pack.</h1>
+      <p>Supporting CSU Pueblo student-athlete alumni through community, connection, and resources when it matters most.</p>
+      <div class="hero-actions">
+        <a class="btn red" href="https://buy.stripe.com/3cIdR294R9kI8CU5gocEw04" target="_blank" rel="noopener">Donate</a>
+        <a class="btn ghost" href="https://forms.gle/6e1N8sohu8yFcCss7" target="_blank" rel="noopener">Nominate an alum</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="images/logo-mark.png" alt="Pack Forever Foundation logo" width="380" height="380">
+  </div>
+  <svg class="ridge" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#0d4a80" d="M0 190 L120 120 L190 150 L330 50 L420 118 L500 90 L640 170 L760 110 L880 30 L980 100 L1070 70 L1200 150 L1310 100 L1440 170 V260 H0Z"/>
+    <path fill="#0a3a68" d="M0 220 L160 160 L260 195 L400 120 L520 190 L680 140 L820 205 L960 130 L1090 190 L1240 140 L1440 215 V260 H0Z"/>
+    <path fill="#f8f9fb" d="M0 246 C240 214 420 256 720 236 S1200 218 1440 244 V260 H0Z"/>
+  </svg>
 </div>
 
-<!-- NAV -->
-<nav>
-  <a href="index.html">Home</a>
-  <a href="events.html">Events</a>
-  <a href="impact.html">Make an Impact</a>
-  <a href="board.html">Board</a>
-</nav>
-
 <!-- MISSION -->
-<section id="mission">
+<section id="mission" class="mission">
   <h2>Our Mission</h2>
   <p>
     Pack Forever Foundation exists to ensure Colorado State University Pueblo
@@ -69,45 +59,68 @@
   </p>
 </section>
 
+<!-- WAYS TO HELP -->
+<div class="band">
+  <section>
+    <h2>Make an Impact</h2>
+    <div class="ways">
+      <div class="way">
+        <h3>Nominate an alum</h3>
+        <p>Know a former student-athlete facing a challenge? Tell us, whether it is your story or someone else&rsquo;s.</p>
+        <a href="https://forms.gle/6e1N8sohu8yFcCss7" target="_blank" rel="noopener">Submit a nomination</a>
+      </div>
+      <div class="way">
+        <h3>Contribute</h3>
+        <p>Your gift helps us provide resources, connections, and assistance to alumni when it matters most.</p>
+        <a href="https://buy.stripe.com/3cIdR294R9kI8CU5gocEw04" target="_blank" rel="noopener">Donate now</a>
+      </div>
+      <div class="way">
+        <h3>Join the community</h3>
+        <p>Reconnect with former teammates, share updates, and support the next generation of Pack alumni.</p>
+        <a href="https://www.facebook.com/groups/938294335353670/" target="_blank" rel="noopener">Join us on Facebook</a>
+      </div>
+    </div>
+  </section>
+</div>
+
 <!-- 2026 OBJECTIVES -->
 <section>
   <h2>2026 Objectives</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Awareness</h3>
-      <p>Expanding recognition of the foundation and increasing visibility within the community.</p>
-    </div>
-    <div class="card">
-      <h3>Education</h3>
-      <p>Clearly communicating our mission, purpose, and the impact we aim to make.</p>
-    </div>
-    <div class="card">
-      <h3>Support</h3>
-      <p>Building the financial and community backing needed to sustain and grow our efforts.</p>
-    </div>
-  </div>
+  <dl class="objectives">
+    <div><dt>Awareness</dt><dd>Expanding recognition of the foundation and increasing visibility within the community.</dd></div>
+    <div><dt>Education</dt><dd>Clearly communicating our mission, purpose, and the impact we aim to make.</dd></div>
+    <div><dt>Support</dt><dd>Building the financial and community backing needed to sustain and grow our efforts.</dd></div>
+  </dl>
 </section>
 
+<!-- BOARD -->
+<section class="board-strip">
+  <h2>Meet the Board</h2>
+  <p>We are former CSU Pueblo student-athletes, committed to supporting the alumni who came before us and after us.</p>
+  <ul class="faces">
+    <li><img src="images/kyle-web.jpg" alt="Kyle Rosenbrock" loading="lazy" style="object-position: center 50%;"><strong>Kyle Rosenbrock</strong><span>President</span></li>
+    <li><img src="images/scotland-web.jpg" alt="Scotland Coyle" loading="lazy" style="object-position: center 20%;"><strong>Scotland Coyle</strong><span>Vice President</span></li>
+    <li><img src="images/austin-web.jpg" alt="Austin Micci" loading="lazy" style="object-position: center 20%;"><strong>Austin Micci</strong><span>Treasurer</span></li>
+    <li><img src="images/drew-web.jpg" alt="Drew Swartz" loading="lazy" style="object-position: center 50%;"><strong>Drew Swartz</strong><span>Secretary</span></li>
+    <li><img src="images/joe-portrait-web.jpg" alt="Joe Rosenbrock" loading="lazy" style="object-position: center 50%;"><strong>Joe Rosenbrock</strong><span>Board Member</span></li>
+  </ul>
+  <a class="btn" href="board.html">Read their stories</a>
+</section>
 
-<!-- SIDE-BY-SIDE CTAs -->
-<div class="cta-row">
-  <div id="impact-preview" class="board-cta">
-    <h2>Make an Impact</h2>
-    <p>
-      There are multiple ways to support Pack Forever Foundation &mdash; nominate an alum in need,
-      contribute to the mission, or join our community. Every action helps us strengthen the Pack.
-    </p>
-    <a class="btn" href="impact.html">Learn How to Get Involved</a>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo-mark.png" alt="Pack Forever Foundation logo" width="84" height="84" loading="lazy">
+      <p>Supporting CSU Pueblo student-athlete alumni.<br>A registered 501(c)(3) nonprofit organization.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://buy.stripe.com/3cIdR294R9kI8CU5gocEw04" target="_blank" rel="noopener">Donate</a>
+      <a href="https://forms.gle/6e1N8sohu8yFcCss7" target="_blank" rel="noopener">Nominate an alum</a>
+      <a href="https://www.facebook.com/groups/938294335353670/" target="_blank" rel="noopener">Facebook community</a>
+      <a href="mailto:packforeverfoundation@gmail.com">packforeverfoundation@gmail.com</a>
+    </div>
   </div>
-  <div class="board-cta">
-    <h2>Meet the Board</h2>
-    <p>Pack Forever Foundation is led by former CSU Pueblo student-athletes who are committed to leading the foundation in its support of the collective athletic alumni.</p>
-    <a class="btn" href="board.html">View Board Members</a>
-  </div>
-</div>
-
-<footer>
-  <p>&copy; 2026 Pack Forever Foundation</p>
+  <p class="copyright">&copy; 2027 Pack Forever Foundation</p>
 </footer>
 
 </body>
