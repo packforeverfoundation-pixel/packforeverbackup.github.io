@@ -511,6 +511,43 @@ section p { max-width: 42em; margin-bottom: 16px; }
 .board-container { max-width: 1160px; padding: 40px 24px 64px; }
 .board-card img { flex: none; }
 
+/* ---------- Our Story ---------- */
+.story-lead { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; align-items: baseline; }
+.story-lead p { font-size: clamp(18px, 1.8vw, 21px); }
+.seasons { list-style: none; margin: 30px 0 14px; display: grid; gap: 12px; }
+.seasons li { display: grid; grid-template-columns: 170px 1fr; align-items: center; gap: 20px; }
+.seasons .who { font-weight: 700; color: #fff; }
+.seasons .track {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  border-radius: 6px;
+  background: rgba(255,255,255,0.07);
+}
+.seasons .track { position: relative; }
+.seasons .track::after { content: ""; position: absolute; top: 0; bottom: 0; left: calc(100% / 12 * 5); width: calc(100% / 12); background: rgba(255,184,28,0.6); }
+.seasons .bar span { position: relative; z-index: 1; }
+.seasons .bar { grid-row: 1; grid-column: var(--s) / var(--e); background: #fff; color: #002244; border-radius: 6px; padding: 9px 12px; font-weight: 700; font-size: 14px; white-space: nowrap; }
+.seasons-note { display: flex; align-items: center; gap: 10px; font-size: 15px; }
+.seasons-note span { flex: none; width: 16px; height: 16px; border-radius: 3px; background: rgba(255,184,28,0.75); }
+.story-next { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+
+/* ---------- Past events ---------- */
+.past { background: #fff; border-top: 1px solid #cdd7e4; }
+.past-event { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; margin-top: 10px; }
+.past-art { width: 100%; height: auto; display: block; border-radius: 8px; }
+.past-event h3 { font-size: 34px; }
+.past-date { font-weight: 700; color: #003366; margin-top: 6px; }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 30px; }
+.photo-grid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; }
+.photo-ask { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 36px; padding-top: 24px; border-top: 1px solid #cdd7e4; }
+.photo-ask p { margin: 0; }
+
+@media (max-width: 800px) {
+  .story-lead, .past-event { grid-template-columns: 1fr; gap: 16px; }
+  .seasons li { grid-template-columns: 1fr; gap: 4px; }
+  .seasons .bar { padding: 7px 10px; font-size: 13px; }
+}
+
 @media (max-width: 768px) {
   .board-card img { max-height: 420px; object-position: center 20%; }
 }
