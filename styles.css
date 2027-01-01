@@ -175,7 +175,7 @@ section p { max-width: 42em; margin-bottom: 16px; }
   .site-header { flex-wrap: wrap; gap: 4px 12px; padding: 8px 16px 0; }
   .site-header { column-gap: 8px; }
   .site-header .brand { gap: 8px; font-size: 19px; }
-  .site-header .brand img { width: 36px; height: 36px; }
+  .site-header .brand img { width: 48px; height: 48px; }
   .site-header .nav-join { margin-left: auto; padding: 9px 11px; font-size: 14px; }
   .site-header .nav-donate { margin-left: 0; padding: 9px 12px; font-size: 14px; }
   .site-header nav { order: 3; width: 100%; margin: 0; justify-content: space-between; gap: 8px; }
