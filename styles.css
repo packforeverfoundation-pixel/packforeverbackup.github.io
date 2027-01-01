@@ -580,3 +580,12 @@ section p { max-width: 42em; margin-bottom: 16px; }
 @media (max-width: 768px) {
   .board-card img { max-height: 420px; object-position: center 20%; }
 }
+
+/* ---------- Board: photos centered beside the text ---------- */
+.board-card { align-items: center; border-left: 6px solid #cc0000; }
+.board-card img { width: 212px; height: 212px; margin: 24px 8px 24px 24px; border-left: none; border-radius: 10px; }
+.board-section:last-child { margin-bottom: 0; }
+@media (max-width: 768px) {
+  .board-card { align-items: stretch; border-left: none; }
+  .board-card img { width: 100%; height: auto; margin: 0; border-radius: 0; }
+}
