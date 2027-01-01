@@ -117,7 +117,12 @@ a:focus-visible { outline: 3px solid #ffb81c; outline-offset: 3px; }
 .hero-page p { max-width: 44em; margin-top: 14px; font-size: 17px; }
 
 .ridge { position: absolute; left: 0; bottom: -1px; width: 100%; height: 200px; }
-.hero-page .ridge { height: 120px; }
+/* Wolf banner behind the page titles (not used on the home page) */
+.hero-page { background: #0b2448; min-height: 380px; display: flex; align-items: center; }
+.hero-page::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,28,60,.86) 0%, rgba(8,28,60,.74) 36%, rgba(8,28,60,0) 64%), url('images/wolf-banner.jpg') center 56% / cover no-repeat; }
+.hero-page .hero-text { width: 100%; padding-top: 48px; padding-bottom: 48px; }
+.hero-page .hero-text > * { max-width: min(580px, 52vw); }
+.hero-page .hero-text > p { max-width: min(470px, 44vw); }
 
 /* ---------- Sections ---------- */
 section { padding: 64px 24px; max-width: 1160px; margin: auto; }
@@ -187,8 +192,10 @@ section p { max-width: 42em; margin-bottom: 16px; }
   .hero-inner { grid-template-columns: 1fr; padding: 40px 20px 130px; gap: 26px; }
   .hero-logo { max-width: 190px; order: -1; justify-self: start; }
   .ridge { height: 130px; }
-  .hero-page .hero-text { padding: 40px 20px 100px; }
-  .hero-page .ridge { height: 90px; }
+  .hero-page { display: block; min-height: 0; }
+  .hero-page .hero-text { padding: 34px 20px 224px; }
+  .hero-page .hero-text > *, .hero-page .hero-text > p { max-width: none; }
+  .hero-page::before { top: auto; height: 230px; background: linear-gradient(180deg, #0b2448 0%, rgba(11,36,72,0) 34%), url('images/wolf-banner.jpg') 95% 88% / auto 310px no-repeat; }
   section { padding: 48px 20px; }
   .mission, .objectives > div { grid-template-columns: 1fr; gap: 6px; }
   .ways { grid-template-columns: 1fr; gap: 32px; }
